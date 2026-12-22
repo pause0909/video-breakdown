@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Breakdown"
+  short_description: "GPT视频拆解：六阶段分析法拆解结构、镜头、节奏与技法"
+  default_prompt: "Use $video-breakdown to break down this video with the six-stage method."
